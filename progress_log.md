@@ -112,3 +112,8 @@
 
 - Work remains in the working tree and has not been committed to Git.
 - Existing source documents and image assets have been preserved unchanged.
+
+## 2026-11-29 — Homepage portrait
+
+- Placed the approved portrait beside Qi Zhang’s name and Leiden University affiliation on the homepage.
+- Checked the portrait at desktop and mobile widths and verified that it appears when navigating back to Home.
