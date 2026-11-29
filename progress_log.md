@@ -117,3 +117,8 @@
 
 - Placed the approved portrait beside Qi Zhang’s name and Leiden University affiliation on the homepage.
 - Checked the portrait at desktop and mobile widths and verified that it appears when navigating back to Home.
+
+## 2026-11-29 — Research figures
+
+- Added the ERP waveforms and scalp topographies alongside the Research introduction and linked each thumbnail to its original PNG.
+- Checked both Research entry points, the desktop layout, and the layout at a mobile width of 390 pixels.
